@@ -1,0 +1,76 @@
+#container {
+  text-align: center;
+
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+#container strong {
+  font-size: 20px;
+  line-height: 26px;
+}
+
+#container p {
+  font-size: 16px;
+  line-height: 22px;
+
+  color: #8c8c8c;
+
+  margin: 0;
+}
+
+#container a {
+  text-decoration: none;
+}
+.centro{
+  text-align: center;
+  position: relative;
+  left:0%;
+  right:50%;
+  top:0%;
+}
+.imagem{
+    text-align: center;
+      align-items: center; 
+  position: relative;
+  left:45.5%;
+  right:0%;
+  top:0%;
+  width: 100px;
+  height: 100px;
+  padding: 0%;
+  border-radius:200px;
+  box-shadow:  
+  0 0 10px #8a2be2,
+  0 0 30px #8a2be2,
+  0 0 60px #8a2be2;
+}
+.botao{  text-align: center;
+  position: relative;
+  left:50%;
+  right:0%;
+  top:0%;
+}
+  .colocarTexto{
+  text-align: center;
+  position: absolute;
+  top:15%;
+  right:10%;
+  left:10%;
+  background-color:#8c8c8c;
+  border-radius:8%;
+    box-shadow:  
+  0 0 10px #8a2be2,
+  0 0 30px #8a2be2,
+  0 0 60px #8a2be2;
+}
+.colocarTexto img{    text-align: center;
+      align-items: center; 
+  width: 100px;
+  height: 100px;
+  padding: 0%;
+  border-radius:200px;
+}
